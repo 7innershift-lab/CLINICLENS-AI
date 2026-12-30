@@ -1,0 +1,6 @@
+{
+  "name": "CLINICLENS AI",
+  "description": "Educational diagnostic reasoning auditor for medical students to identify reasoning gaps, overlooked clinical clues, premature diagnostic closure, and missing differential diagnoses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
